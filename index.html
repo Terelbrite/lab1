@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №1 — Варіант 0</title>
+</head>
+<body>
+
+    <header>
+        <h1>Навчальний портал (Варіант 0)</h1>
+        <p>Приклад структури HTML-документа без використання CSS.</p>
+        <nav aria-label="Навігація сторінкою">
+            <ul>
+                <li><a href="#math">Оформлений текст</a></li>
+                <li><a href="#quiz">Питання та відповіді</a></li>
+                <li><a href="#grades">Успішність студентів</a></li>
+                <li><a href="#register">Реєстрація</a></li>
+                <li><a href="#banner">Сайт університету</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <section id="math">
+            <h2>1. Тригонометрична тотожність та нерівності</h2>
+            <p>
+                Основна <strong>тригонометрична тотожність:</strong><br>
+                <em>cos</em><sup>2</sup><strong>&alpha;</strong> + <em>sin</em><sup>2</sup><strong>&alpha;</strong> = 1<br>
+                Приклад суворої нерівності: &alpha;&lt;&beta;.<br>
+                Нестрога нерівність &alpha;&le;&beta; означає, що<br>
+                або &alpha;&lt;&beta;, або &alpha;=&beta;.
+            </p>
+            <p>
+                <small>Додаткова властивість: для кутів &alpha;<sub>1</sub> та &alpha;<sub>2</sub> виконується &alpha;<sub>1</sub> &lt; &alpha;<sub>2</sub> &rArr; &alpha;<sub>1</sub> &le; &alpha;<sub>2</sub>.</small>
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="quiz">
+            <h2>2. Міні-тест для перевірки знань</h2>
+            <ol>
+                <li>
+                    <strong>Яка основна тригонометрична тотожність?</strong>
+                    <ol type="a">
+                        <li>sin &alpha; + cos &alpha; = 1</li>
+                        <li>cos<sup>2</sup>&alpha; + sin<sup>2</sup>&alpha; = 1</li>
+                        <li>cos<sup>2</sup>&alpha; &minus; sin<sup>2</sup>&alpha; = 1</li>
+                        <li>tg &alpha; + ctg &alpha; = 1</li>
+                    </ol>
+                </li>
+                <li>
+                    <strong>Яка HTML-сутність використовується для відображення символу &laquo;&le;&raquo;?</strong>
+                    <ol type="a">
+                        <li>&amp;lt;</li>
+                        <li>&amp;gt;</li>
+                        <li>&amp;le;</li>
+                        <li>&amp;ge;</li>
+                    </ol>
+                </li>
+                <li>
+                    <strong>Який тег призначений для створення нумерованого списку?</strong>
+                    <ol type="a">
+                        <li>&lt;ul&gt;</li>
+                        <li>&lt;ol&gt;</li>
+                        <li>&lt;dl&gt;</li>
+                        <li>&lt;li&gt;</li>
+                    </ol>
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+        <section id="grades">
+            <h2>3. Успішність студентів 3-го курсу</h2>
+            <table border="1">
+                <caption>Результати семестрового контролю (за 100-бальною шкалою)</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" rowspan="2">Студент</th>
+                        <th scope="colgroup" colspan="4">Дисципліни 3-го курсу</th>
+                        <th scope="col" rowspan="2">Середній бал</th>
+                    </tr>
+                    <tr>
+                        <th scope="col">Комп&rsquo;ютерні мережі</th>
+                        <th scope="col">Інтернет-технології</th>
+                        <th scope="col">Системне програмування</th>
+                        <th scope="col">Операційні системи</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Коваленко О. І.</th>
+                        <td>92</td>
+                        <td>95</td>
+                        <td>88</td>
+                        <td>93</td>
+                        <td>92,0</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Бондаренко М. В.</th>
+                        <td>85</td>
+                        <td>89</td>
+                        <td>82</td>
+                        <td>88</td>
+                        <td>86,0</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Шевченко Д. С.</th>
+                        <td>78</td>
+                        <td>86</td>
+                        <td>82</td>
+                        <td>74</td>
+                        <td>80,0</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Середній бал</th>
+                        <td>85,0</td>
+                        <td>90,0</td>
+                        <td>84,0</td>
+                        <td>85,0</td>
+                        <td><strong>86,0</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="register">
+            <h2>4. Реєстрація відвідувача сайту</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Дані облікового запису</legend>
+
+                    <p>
+                        <label for="fullname">Прізвище та ім&rsquo;я:</label><br>
+                        <input type="text" id="fullname" name="fullname" placeholder="Іваненко Іван" required>
+                    </p>
+
+                    <p>
+                        <label for="username">Логін:</label><br>
+                        <input type="text" id="username" name="username" minlength="4" maxlength="20" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Електронна пошта:</label><br>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                    </p>
+
+                    <p>
+                        <label for="password">Пароль:</label><br>
+                        <input type="password" id="password" name="password" minlength="6" required>
+                    </p>
+
+                    <p>
+                        <label for="password-confirm">Підтвердження пароля:</label><br>
+                        <input type="password" id="password-confirm" name="password_confirm" minlength="6" required>
+                    </p>
+
+                    <p>
+                        <label for="birthdate">Дата народження:</label><br>
+                        <input type="date" id="birthdate" name="birthdate">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Додаткова інформація</legend>
+
+                    <p>
+                        <strong>Статус відвідувача:</strong><br>
+                        <input type="radio" id="role-student" name="role" value="student" checked>
+                        <label for="role-student">Студент</label><br>
+                        <input type="radio" id="role-teacher" name="role" value="teacher">
+                        <label for="role-teacher">Викладач</label><br>
+                        <input type="radio" id="role-guest" name="role" value="guest">
+                        <label for="role-guest">Гість</label>
+                    </p>
+
+                    <p>
+                        <label for="course">Курс навчання:</label><br>
+                        <select id="course" name="course">
+                            <option value="1">1 курс</option>
+                            <option value="2">2 курс</option>
+                            <option value="3" selected>3 курс</option>
+                            <option value="4">4 курс</option>
+                            <option value="master">Магістратура</option>
+                            <option value="none">Не є студентом</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <strong>Напрями інтересів:</strong><br>
+                        <input type="checkbox" id="int-web" name="interests" value="web" checked>
+                        <label for="int-web">Web-розробка</label><br>
+                        <input type="checkbox" id="int-sys" name="interests" value="sys">
+                        <label for="int-sys">Системне програмування</label><br>
+                        <input type="checkbox" id="int-net" name="interests" value="net">
+                        <label for="int-net">Комп&rsquo;ютерні мережі</label>
+                    </p>
+
+                    <p>
+                        <label for="comment">Короткий коментар:</label><br>
+                        <textarea id="comment" name="comment" rows="3" cols="40" placeholder="Додаткова інформація про себе..."></textarea>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <label for="agree">Погоджуюсь із правилами сайту</label>
+                    </p>
+
+                    <p>
+                        <button type="submit">Зареєструватися</button>
+                        <button type="reset">Очистити форму</button>
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="banner">
+            <h2>5. Офіційний сайт університету</h2>
+            <p>
+                <a href="https://nure.ua/" target="_blank" rel="noopener noreferrer">
+                    <img src="banner.png" alt="Банер ХНУРЕ — перейти на офіційний сайт університету">
+                </a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Лабораторна робота №1. Варіант 0.</p>
+    </footer>
+
+</body>
+</html>
